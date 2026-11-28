@@ -1,8 +1,7 @@
-"""Mirror public @crprojects documents using a bot-only MTProto session."""
+"""Mirror private or public CR Projects documents with a dedicated bot session."""
 import asyncio
 import base64
 import sys
-import time
 import hashlib
 import json
 import os
@@ -13,8 +12,8 @@ from urllib.parse import quote
 
 import requests
 from telethon import TelegramClient
-from telethon.sessions import MemorySession
-from telethon.tl.types import DocumentAttributeFilename
+from telethon.sessions import StringSession
+from telethon.tl.types import DocumentAttributeFilename, InputPeerChannel
 
 CHANNEL = 'crprojects'
 REPO = os.environ.get('GITHUB_REPOSITORY', 'Crey31/crprojects')
@@ -79,25 +78,11 @@ def hash_file(path):
         return hashlib.file_digest(f, 'sha256').hexdigest()
 
 
-def public_latest():
-    try:
-        response = requests.get(f'https://t.me/s/{CHANNEL}', params={'_': int(time.time())},
-                                headers={'Cache-Control': 'no-cache'}, timeout=30)
-        response.raise_for_status()
-        ids = re.findall(r'data-post=[\"\']' + CHANNEL + r'/(\d+)[\"\']', response.text, re.I)
-        if ids:
-            return max(map(int, ids))
-    except requests.RequestException:
-        pass
-    print('Public preview unavailable; using a limited ID probe.', flush=True)
-    return 0
-
-
 def release_assets(session, create=True):
     response = session.get(f'{API}/releases/tags/{TAG}', timeout=30)
     if response.status_code == 404 and create:
         response = session.post(f'{API}/releases', json={
-            'tag_name': TAG, 'name': 'CR Projects', 'body': 'Public project files from https://t.me/crprojects',
+            'tag_name': TAG, 'name': 'CR Projects', 'body': 'CR Projects public downloads',
             'draft': False, 'prerelease': False}, timeout=30)
     release = checked(response).json()
     assets = {}
@@ -144,7 +129,6 @@ async def sync():
         raise RuntimeError('Unexpected existing catalog; refusing to change it.')
     previous = {p['asset_name']: p for p in old.get('projects', [])}
     observed = max([int(old.get('last_message_id', 0))] + [int(p['message_id']) for p in previous.values()])
-    public_id = public_latest()
     forced = int(os.environ.get('TG_LAST_ID', '') or '0')
     if forced < 0:
         raise ValueError('TG_LAST_ID must be positive or empty')
@@ -152,22 +136,29 @@ async def sync():
     with github_session() as gh:
         _, existing_assets = release_assets(gh)
     asset_high = max([managed_id(name) for name in existing_assets] + [0])
-    upper = max(public_id, forced, observed, asset_high) + 100
+    upper = max(forced, observed, asset_high) + 100
     if upper > 10000:
         raise RuntimeError('ID range exceeds 10000; adjust scanning strategy for a large channel.')
     print(f'Scanning Telegram message IDs 1..{upper}', flush=True)
-    client = TelegramClient(MemorySession(), int(os.environ['TG_API_ID']), os.environ['TG_API_HASH'], flood_sleep_threshold=60)
+    config = json.loads(os.environ['TG_PRIVATE_CONFIG'])
+    client = TelegramClient(StringSession(config['session']), int(os.environ['TG_API_ID']),
+                            os.environ['TG_API_HASH'], flood_sleep_threshold=60, receive_updates=False)
     try:
-        await client.start(bot_token=os.environ['TG_BOT_TOKEN'])
+        await client.connect()
+        if not await client.is_user_authorized():
+            raise RuntimeError('Bot session expired; regenerate TG_PRIVATE_CONFIG. Mirror unchanged.')
         me = await client.get_me()
-        if not me or not me.bot:
-            raise RuntimeError('Expected bot account')
-        channel = await client.get_entity(CHANNEL)
+        expected_bot = int(os.environ['TG_BOT_TOKEN'].split(':', 1)[0])
+        if not me or not me.bot or me.id != expected_bot or me.id != int(config['bot_id']):
+            raise RuntimeError('Expected configured bot account')
+        entity = InputPeerChannel(int(config['channel_id']), int(config['access_hash']))
+        channel = await client.get_entity(entity)
+        if channel.id != int(config['channel_id']):
+            raise RuntimeError('Unexpected channel identity.')
         if not getattr(channel, 'broadcast', False):
             raise RuntimeError('Expected a broadcast channel.')
         if old.get('channel_id') is not None and int(old['channel_id']) != channel.id:
             raise RuntimeError('Channel identity changed; refusing to modify the catalog.')
-        entity = await client.get_input_entity(channel)
         await require_admin(client, entity, me)
         projects = {}
         last = 0
@@ -194,8 +185,10 @@ async def sync():
                 key = name.casefold()
                 if key not in projects or message.id > projects[key][0].id:
                     projects[key] = (message, name)
-        if last < public_id:
-            raise RuntimeError('Public preview and bot disagree; keeping existing catalog and files.')
+        if forced and last < forced:
+            raise RuntimeError('The specified latest message was not found; check its ID.')
+        if old.get('source_mode') != 'private-ready' and previous and not projects:
+            raise RuntimeError('Migration check found no projects; keeping the existing mirror.')
         await require_admin(client, entity, me)
         print(f'Telegram scan complete: {len(projects)} projects.', flush=True)
         with github_session() as gh:
@@ -240,7 +233,7 @@ async def sync():
                                    'message_id': message.id, 'size': size, 'sha256': digest,
                                    'asset_id': asset['id'], 'asset_name': asset_name,
                                    'url': f'https://github.com/{REPO}/releases/download/{TAG}/{quote(asset_name)}',
-                                   'telegram_url': f'https://t.me/{CHANNEL}/{message.id}'})
+                                   'telegram_url': ''})
             # Only a successful, complete scan contributes to removal confirmation.
             # Count distinct workflow runs, not retries of the same run.
             current_run = run_key()
@@ -250,9 +243,11 @@ async def sync():
             if same_run:
                 old_pending = old.get('confirmed_removals', [])
             result, pending, cleanup = choose_catalog(previous, result, assets, old_pending)
+            # Do not expose private post links (including retained stale entries).
+            result = [dict(project, telegram_url='') for project in result]
             # Avoid authorizing new cleanup if bot permissions changed during upload.
             await require_admin(client, entity, me)
-            catalog = {'channel': CHANNEL, 'channel_id': channel.id,
+            catalog = {'channel': CHANNEL, 'channel_id': channel.id, 'source_mode': 'private-ready',
                        'last_message_id': max(last, observed), 'projects': result,
                        'pending_removals': pending,
                        'confirmed_removals': sorted(set(pending) & set(old_pending))}
