@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       last_message_id:
-        description: 'Optional: latest Telegram post ID (number at the end of its URL)'
+        description: 'Optional: latest existing Telegram post ID (last number of its link)'
         required: false
         type: string
 permissions:
@@ -28,6 +28,7 @@ jobs:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_PRIVATE_CONFIG: ${{ secrets.TG_PRIVATE_CONFIG }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TG_LAST_ID: ${{ inputs.last_message_id }}
         run: python sync_projects.py
