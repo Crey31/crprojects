@@ -1,7 +1,7 @@
 {
   "channel": "crprojects",
   "channel_id": 4438104099,
-  "last_message_id": 16,
+  "last_message_id": 17,
   "projects": [
     {
       "name": "XLXS_STUDIO.zip",
@@ -90,16 +90,19 @@
       "asset_name": "15-5474313084384357186-EchoDisk.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/15-5474313084384357186-EchoDisk.zip",
       "telegram_url": "https://t.me/crprojects/15"
+    },
+    {
+      "name": "хуй.zip",
+      "description": "",
+      "message_id": 17,
+      "size": 112,
+      "sha256": "3d1dc114038b6f90be7fa83bf4a9339bbe793dfe70eacba2a100a034babe19b2",
+      "asset_id": 802710429,
+      "asset_name": "17-5210799678085444327-___.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/17-5210799678085444327-___.zip",
+      "telegram_url": "https://t.me/crprojects/17"
     }
   ],
-  "pending_removals": [
-    "16-5210799678085444238-D.zip"
-  ],
-  "confirmed_removals": [
-    "16-5210799678085444238-D.zip"
-  ],
-  "scan_run": [
-    "46091792656",
-    "1"
-  ]
+  "pending_removals": [],
+  "confirmed_removals": []
 }
