@@ -93,14 +93,6 @@
       "telegram_url": ""
     }
   ],
-  "pending_removals": [
-    "18-5210799678085444331-___.zip"
-  ],
-  "confirmed_removals": [
-    "18-5210799678085444331-___.zip"
-  ],
-  "scan_run": [
-    "46100734538",
-    "1"
-  ]
+  "pending_removals": [],
+  "confirmed_removals": []
 }
