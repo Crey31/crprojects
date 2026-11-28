@@ -105,11 +105,14 @@
     }
   ],
   "pending_removals": [
+    "11-5210799678085444200-Win10_Opt.zip",
+    "18-5210799678085444331-___.zip"
+  ],
+  "confirmed_removals": [
     "11-5210799678085444200-Win10_Opt.zip"
   ],
-  "confirmed_removals": [],
   "scan_run": [
-    "46097557347",
+    "46099207955",
     "1"
   ]
 }
