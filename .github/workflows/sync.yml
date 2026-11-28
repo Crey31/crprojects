@@ -15,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -43,3 +44,7 @@ jobs:
             git commit -m 'Update project catalog'
             git push origin HEAD:main
           fi
+      - name: Delete confirmed obsolete archives
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python sync_projects.py --cleanup
