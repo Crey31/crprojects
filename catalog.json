@@ -1,6 +1,7 @@
 {
   "channel": "crprojects",
   "channel_id": 4438104099,
+  "source_mode": "private-ready",
   "last_message_id": 17,
   "projects": [
     {
@@ -12,7 +13,7 @@
       "asset_id": 802534841,
       "asset_name": "5-5407070917484388784-XLXS_STUDIO.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/5-5407070917484388784-XLXS_STUDIO.zip",
-      "telegram_url": "https://t.me/crprojects/5"
+      "telegram_url": ""
     },
     {
       "name": "SpotifyScript.zip",
@@ -23,7 +24,7 @@
       "asset_id": 802534926,
       "asset_name": "6-5407070917484388787-SpotifyScript.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/6-5407070917484388787-SpotifyScript.zip",
-      "telegram_url": "https://t.me/crprojects/6"
+      "telegram_url": ""
     },
     {
       "name": "InfoPC.zip",
@@ -34,7 +35,7 @@
       "asset_id": 802534972,
       "asset_name": "8-5442987358158890539-InfoPC.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/8-5442987358158890539-InfoPC.zip",
-      "telegram_url": "https://t.me/crprojects/8"
+      "telegram_url": ""
     },
     {
       "name": "Win10_Opt.zip",
@@ -45,7 +46,7 @@
       "asset_id": 802534991,
       "asset_name": "11-5210799678085444200-Win10_Opt.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/11-5210799678085444200-Win10_Opt.zip",
-      "telegram_url": "https://t.me/crprojects/11"
+      "telegram_url": ""
     },
     {
       "name": "EchoPlayer.zip",
@@ -56,7 +57,7 @@
       "asset_id": 802545870,
       "asset_name": "12-5454001441012231907-EchoPlayer.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/12-5454001441012231907-EchoPlayer.zip",
-      "telegram_url": "https://t.me/crprojects/12"
+      "telegram_url": ""
     },
     {
       "name": "Win11_Opt.zip",
@@ -67,7 +68,7 @@
       "asset_id": 802546041,
       "asset_name": "13-5449799803355575827-Win11_Opt.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/13-5449799803355575827-Win11_Opt.zip",
-      "telegram_url": "https://t.me/crprojects/13"
+      "telegram_url": ""
     },
     {
       "name": "EchoTaskbar.zip",
@@ -78,7 +79,7 @@
       "asset_id": 802546071,
       "asset_name": "14-5456253240825915209-EchoTaskbar.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/14-5456253240825915209-EchoTaskbar.zip",
-      "telegram_url": "https://t.me/crprojects/14"
+      "telegram_url": ""
     },
     {
       "name": "EchoDisk.zip",
@@ -89,7 +90,7 @@
       "asset_id": 802546113,
       "asset_name": "15-5474313084384357186-EchoDisk.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/15-5474313084384357186-EchoDisk.zip",
-      "telegram_url": "https://t.me/crprojects/15"
+      "telegram_url": ""
     },
     {
       "name": "хуй.zip",
@@ -100,7 +101,7 @@
       "asset_id": 802710429,
       "asset_name": "17-5210799678085444327-___.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/17-5210799678085444327-___.zip",
-      "telegram_url": "https://t.me/crprojects/17"
+      "telegram_url": ""
     }
   ],
   "pending_removals": [],
