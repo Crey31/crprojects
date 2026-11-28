@@ -41,10 +41,10 @@ function Save-Project($item) {
     if (Test-Path -LiteralPath $target) {
         if ((Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash -eq $item.sha256) {
             Write-Host "  Already downloaded: $name" -ForegroundColor Green
-            return
+            return $true
         }
         $answer = Read-Host "  $name already exists with different content. Replace? [y/N]"
-        if ($answer -ne 'y') { return }
+        if ($answer -ne 'y') { return $false }
     }
     $temp = Join-Path $Destination ([Guid]::NewGuid().ToString() + '.part')
     try {
@@ -56,6 +56,7 @@ function Save-Project($item) {
         }
         Move-Item -LiteralPath $temp -Destination $target -Force
         Write-Host "  Saved: $name" -ForegroundColor Green
+        return $true
     } finally {
         if (Test-Path -LiteralPath $temp) { Remove-Item -LiteralPath $temp -Force }
     }
@@ -95,8 +96,16 @@ while ($true) {
         if (-not $valid) { $selection = @() }
     }
     if (-not $selection.Count) { Write-Warning 'Nothing selected.' }
+    $hasSavedFiles = $false
     foreach ($item in $selection) {
-        try { Save-Project $item } catch { Write-Warning "$($item.name): $($_.Exception.Message)" }
+        try {
+            if (Save-Project $item) { $hasSavedFiles = $true }
+        } catch { Write-Warning "$($item.name): $($_.Exception.Message)" }
+    }
+    if ($hasSavedFiles) {
+        try {
+            Invoke-Item -LiteralPath $Destination -ErrorAction Stop
+        } catch { Write-Warning "Could not open download folder: $($_.Exception.Message)" }
     }
     Read-Host 'Enter to return' | Out-Null
 }
