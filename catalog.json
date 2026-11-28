@@ -91,25 +91,16 @@
       "asset_name": "15-5474313084384357186-EchoDisk.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/15-5474313084384357186-EchoDisk.zip",
       "telegram_url": ""
-    },
-    {
-      "name": "хуй.zip",
-      "description": "",
-      "message_id": 17,
-      "size": 112,
-      "sha256": "3d1dc114038b6f90be7fa83bf4a9339bbe793dfe70eacba2a100a034babe19b2",
-      "asset_id": 802710429,
-      "asset_name": "17-5210799678085444327-___.zip",
-      "url": "https://github.com/Crey31/crprojects/releases/download/projects/17-5210799678085444327-___.zip",
-      "telegram_url": ""
     }
   ],
   "pending_removals": [
     "17-5210799678085444327-___.zip"
   ],
-  "confirmed_removals": [],
+  "confirmed_removals": [
+    "17-5210799678085444327-___.zip"
+  ],
   "scan_run": [
-    "46093442759",
+    "46093486071",
     "1"
   ]
 }
