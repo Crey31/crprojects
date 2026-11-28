@@ -103,6 +103,12 @@
       "telegram_url": "https://t.me/crprojects/16"
     }
   ],
-  "pending_removals": [],
-  "confirmed_removals": []
+  "pending_removals": [
+    "16-5210799678085444238-D.zip"
+  ],
+  "confirmed_removals": [],
+  "scan_run": [
+    "46091368886",
+    "1"
+  ]
 }
