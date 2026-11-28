@@ -12,7 +12,6 @@ function Get-Projects {
 function Show-Menu {
     Clear-Host
     Write-Host '  C R   /   P R O J E C T S' -ForegroundColor Cyan
-    Write-Host '  t.me/crprojects' -ForegroundColor DarkGray
     Write-Host ('  ' + ('-' * 52)) -ForegroundColor DarkGray
     for ($i=0; $i -lt $script:projects.Count; $i++) {
         $item = $script:projects[$i]
@@ -79,7 +78,6 @@ while ($true) {
             $item = $script:projects[$n-1]
             Write-Host "`n$($item.name)" -ForegroundColor Cyan
             Write-Host $item.description
-            Write-Host "`n$($item.telegram_url)" -ForegroundColor DarkGray
         } else { Write-Warning 'Unknown project.' }
         Read-Host 'Enter to return' | Out-Null
         continue
