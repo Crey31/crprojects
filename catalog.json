@@ -1,5 +1,6 @@
 {
   "channel": "crprojects",
+  "channel_id": 4438104099,
   "last_message_id": 16,
   "projects": [
     {
@@ -101,5 +102,7 @@
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/16-5210799678085444238-D.zip",
       "telegram_url": "https://t.me/crprojects/16"
     }
-  ]
+  ],
+  "pending_removals": [],
+  "confirmed_removals": []
 }
