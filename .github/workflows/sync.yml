@@ -6,8 +6,6 @@ on:
         description: 'Optional: latest Telegram post ID (number at the end of its URL)'
         required: false
         type: string
-  schedule:
-    - cron: '3-58/5 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -20,7 +18,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Install dependencies
