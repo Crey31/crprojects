@@ -1,0 +1,94 @@
+{
+  "channel": "crprojects",
+  "last_message_id": 15,
+  "projects": [
+    {
+      "name": "XLXS_STUDIO.zip",
+      "description": "Локальный XLSX Reader - просмотр и редактирование Excel-таблиц без установки дополнительных программ и использования онлайн-сервисов.",
+      "message_id": 5,
+      "size": 9725,
+      "sha256": "bfee02b9394f0166a8e5069da56bbc4117a74d1b16298f96bde226b6eca81feb",
+      "asset_id": 802534841,
+      "asset_name": "5-5407070917484388784-XLXS_STUDIO.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/5-5407070917484388784-XLXS_STUDIO.zip",
+      "telegram_url": "https://t.me/crprojects/5"
+    },
+    {
+      "name": "SpotifyScript.zip",
+      "description": "SpotifyScript - позволяет ставить музыку на паузу и переключать треки боковыми кнопками мышки. Автоматически добавляет себя в автозапуск",
+      "message_id": 6,
+      "size": 561804,
+      "sha256": "c185ff9eef0bf94d59b20de48bf71be28f23e8c2eda311acf418dbae6fd70ae2",
+      "asset_id": 802534926,
+      "asset_name": "6-5407070917484388787-SpotifyScript.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/6-5407070917484388787-SpotifyScript.zip",
+      "telegram_url": "https://t.me/crprojects/6"
+    },
+    {
+      "name": "InfoPC.zip",
+      "description": "Inspector PC - Быстрый сборщик информации про ваш ПК ,не требует посторонних приложений",
+      "message_id": 8,
+      "size": 24671,
+      "sha256": "1b42d6edfc6cdab985b523ab88982cfa4fa8c0bb73e1efd9b0c699cd611f7468",
+      "asset_id": 802534972,
+      "asset_name": "8-5442987358158890539-InfoPC.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/8-5442987358158890539-InfoPC.zip",
+      "telegram_url": "https://t.me/crprojects/8"
+    },
+    {
+      "name": "Win10_Opt.zip",
+      "description": "Облегчённая Windows 10 Pro: вырезан Defender и Windows Update, удалены встроенные приложения и ненужные компоненты, отключены лишние службы и фоновые процессы, оптимизированы системные настройки для минимального потребления ОЗУ и максимального FPS в играх.",
+      "message_id": 11,
+      "size": 18013,
+      "sha256": "a4cf6a45dc423ad4872003db81b2491fa558df3198ea3ca169bfc32bd9d092c3",
+      "asset_id": 802534991,
+      "asset_name": "11-5210799678085444200-Win10_Opt.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/11-5210799678085444200-Win10_Opt.zip",
+      "telegram_url": "https://t.me/crprojects/11"
+    },
+    {
+      "name": "EchoPlayer.zip",
+      "description": "EchoPlayer - удобный видеоплеер для Windows с современным тёмным интерфейсом.\nПоддерживает плейлист с автоматическим добавлением всех видео из выбранной папки, переключение между роликами, переименование файлов и быстрый переход к их расположению. Есть функция автоматического воспроизведения следующего видео.\nПлеер можно назначить проигрывателем по умолчанию, чтобы открывать видеофайлы напрямую через EchoPlayer.\nГорячие клавиши, регулировка громкости, перемотка и два режима полноэкранного просмотра делают использование ещё удобнее.\nНичего лишнего - только удобный просмотр видео.",
+      "message_id": 12,
+      "size": 82060762,
+      "sha256": "f0ffbf76d64252fffabf8d7171f23695371202e4a8a4bcc96628dcadfcf2e5a3",
+      "asset_id": 802545870,
+      "asset_name": "12-5454001441012231907-EchoPlayer.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/12-5454001441012231907-EchoPlayer.zip",
+      "telegram_url": "https://t.me/crprojects/12"
+    },
+    {
+      "name": "Win11_Opt.zip",
+      "description": "Идентичная оптимизация ,но только для Windows 11 Pro",
+      "message_id": 13,
+      "size": 35761,
+      "sha256": "5b0375c9a9f03c1da58a2fb9e97894a9ef6f011e18d8722392a48ca4b415020f",
+      "asset_id": 802546041,
+      "asset_name": "13-5449799803355575827-Win11_Opt.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/13-5449799803355575827-Win11_Opt.zip",
+      "telegram_url": "https://t.me/crprojects/13"
+    },
+    {
+      "name": "EchoTaskbar.zip",
+      "description": "EchoTaskbar - Утилита для кастомизации панели задач для Windows 10 Pro :\n- Полная прозрачность 24/7\n- Удаление текста из поиска\n- Компактный поиск на 265px\n- Тёмная тема и серый акцент\n- Автозапуск вместе с Windows\nОдин EXE (40 КБ), без установки и дополнительных библиотек. Работает в фоне с минимальной нагрузкой.",
+      "message_id": 14,
+      "size": 30253,
+      "sha256": "a1c8db48904ed609d4ef84575c2b3c6e6ddd7df9dc99124570dd8e8594d4cf53",
+      "asset_id": 802546071,
+      "asset_name": "14-5456253240825915209-EchoTaskbar.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/14-5456253240825915209-EchoTaskbar.zip",
+      "telegram_url": "https://t.me/crprojects/14"
+    },
+    {
+      "name": "EchoDisk.zip",
+      "description": "ECHO / DISK — Deep Storage Analyzer\nМощный инструмент для анализа дисков и управления файлами Windows 10/11.\n\nОсновные возможности:\n- Глубокое сканирование скрытых и системных файлов.\n- Поиск крупных файлов и папок.\n- База из 20 636 расширений с описаниями.\n- Сортировка, фильтрация и быстрый поиск.\n- Обновление данных без повторного сканирования.\n- Мониторинг свободного и занятого пространства.\n- Экспорт результатов в CSV.\n- SMART ACL — быстрая выдача полного доступа к файлам и папкам, включая защищённые объекты.\n\nТребования: Windows 10/11 x64, .NET Framework 4.x. Для изменения защищённых файлов нужны права администратора.\nОдин EXE. Без установки. Без интернета. Полный контроль над диском.",
+      "message_id": 15,
+      "size": 365258,
+      "sha256": "557853591194ec0cd0af28c44fab8ac33883493cec7298398957d3a7a3779d9f",
+      "asset_id": 802546113,
+      "asset_name": "15-5474313084384357186-EchoDisk.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/15-5474313084384357186-EchoDisk.zip",
+      "telegram_url": "https://t.me/crprojects/15"
+    }
+  ]
+}
