@@ -41,11 +41,11 @@
       "name": "Win10_Opt.zip",
       "description": "Облегчённая Windows 10 Pro: вырезан Defender и Windows Update, удалены встроенные приложения и ненужные компоненты, отключены лишние службы и фоновые процессы, оптимизированы системные настройки для минимального потребления ОЗУ и максимального FPS в играх.",
       "message_id": 11,
-      "size": 18962,
-      "sha256": "b6f7f44947add00dc22b48253a173a36d7f2d0e0b1ca36e0581a85836e96b1ed",
-      "asset_id": 802876998,
-      "asset_name": "11-5210799678085444340-Win10_Opt.zip",
-      "url": "https://github.com/Crey31/crprojects/releases/download/projects/11-5210799678085444340-Win10_Opt.zip",
+      "size": 22750,
+      "sha256": "8f986e23dc740b7c0df84a28f1fa3225c8db92c4cd5d8fd511d805a928123d64",
+      "asset_id": 850782505,
+      "asset_name": "11-5242611723457835090-Win10_Opt.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/11-5242611723457835090-Win10_Opt.zip",
       "telegram_url": ""
     },
     {
@@ -93,6 +93,12 @@
       "telegram_url": ""
     }
   ],
-  "pending_removals": [],
-  "confirmed_removals": []
+  "pending_removals": [
+    "11-5210799678085444340-Win10_Opt.zip"
+  ],
+  "confirmed_removals": [],
+  "scan_run": [
+    "48080193252",
+    "1"
+  ]
 }
