@@ -16,6 +16,17 @@
       "telegram_url": ""
     },
     {
+      "name": "EchoSpot.zip",
+      "description": "SpotifyScript - позволяет ставить музыку на паузу и переключать треки боковыми кнопками мышки. Автоматически добавляет себя в автозапуск",
+      "message_id": 6,
+      "size": 3089978,
+      "sha256": "2d73634925b53e964cfabb25c0aa690d9b2fa7e0254e3a8a6ac1078a7f95dc2b",
+      "asset_id": 873632018,
+      "asset_name": "6-5257990708559655587-EchoSpot.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/6-5257990708559655587-EchoSpot.zip",
+      "telegram_url": ""
+    },
+    {
       "name": "SpotifyScript.zip",
       "description": "SpotifyScript - позволяет ставить музыку на паузу и переключать треки боковыми кнопками мышки. Автоматически добавляет себя в автозапуск",
       "message_id": 6,
@@ -104,6 +115,12 @@
       "telegram_url": ""
     }
   ],
-  "pending_removals": [],
-  "confirmed_removals": []
+  "pending_removals": [
+    "6-5407070917484388787-SpotifyScript.zip"
+  ],
+  "confirmed_removals": [],
+  "scan_run": [
+    "49084040417",
+    "1"
+  ]
 }
