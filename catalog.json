@@ -104,14 +104,6 @@
       "telegram_url": ""
     }
   ],
-  "pending_removals": [
-    "6-5407070917484388787-SpotifyScript.zip"
-  ],
-  "confirmed_removals": [
-    "6-5407070917484388787-SpotifyScript.zip"
-  ],
-  "scan_run": [
-    "49084108592",
-    "1"
-  ]
+  "pending_removals": [],
+  "confirmed_removals": []
 }
