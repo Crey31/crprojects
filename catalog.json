@@ -27,17 +27,6 @@
       "telegram_url": ""
     },
     {
-      "name": "SpotifyScript.zip",
-      "description": "SpotifyScript - позволяет ставить музыку на паузу и переключать треки боковыми кнопками мышки. Автоматически добавляет себя в автозапуск",
-      "message_id": 6,
-      "size": 561804,
-      "sha256": "c185ff9eef0bf94d59b20de48bf71be28f23e8c2eda311acf418dbae6fd70ae2",
-      "asset_id": 802534926,
-      "asset_name": "6-5407070917484388787-SpotifyScript.zip",
-      "url": "https://github.com/Crey31/crprojects/releases/download/projects/6-5407070917484388787-SpotifyScript.zip",
-      "telegram_url": ""
-    },
-    {
       "name": "EchoInspector.zip",
       "description": "Inspector PC - Быстрый сборщик информации про ваш ПК ,не требует посторонних приложений",
       "message_id": 8,
@@ -118,9 +107,11 @@
   "pending_removals": [
     "6-5407070917484388787-SpotifyScript.zip"
   ],
-  "confirmed_removals": [],
+  "confirmed_removals": [
+    "6-5407070917484388787-SpotifyScript.zip"
+  ],
   "scan_run": [
-    "49084040417",
+    "49084108592",
     "1"
   ]
 }
