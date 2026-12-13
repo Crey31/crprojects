@@ -27,6 +27,17 @@
       "telegram_url": ""
     },
     {
+      "name": "EchoInspector.zip",
+      "description": "Inspector PC - Быстрый сборщик информации про ваш ПК ,не требует посторонних приложений",
+      "message_id": 8,
+      "size": 453262,
+      "sha256": "435b35f1fcf80f7b53e7bdbc34b274ba608a3c999d272ede99a7b362cda719ba",
+      "asset_id": 873202908,
+      "asset_name": "8-5255738908745969256-EchoInspector.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/8-5255738908745969256-EchoInspector.zip",
+      "telegram_url": ""
+    },
+    {
       "name": "InfoPC.zip",
       "description": "Inspector PC - Быстрый сборщик информации про ваш ПК ,не требует посторонних приложений",
       "message_id": 8,
@@ -104,6 +115,12 @@
       "telegram_url": ""
     }
   ],
-  "pending_removals": [],
-  "confirmed_removals": []
+  "pending_removals": [
+    "8-5442987358158890539-InfoPC.zip"
+  ],
+  "confirmed_removals": [],
+  "scan_run": [
+    "49071838124",
+    "1"
+  ]
 }
