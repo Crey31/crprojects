@@ -104,14 +104,6 @@
       "telegram_url": ""
     }
   ],
-  "pending_removals": [
-    "8-5255738908745969256-EchoInspector.zip"
-  ],
-  "confirmed_removals": [
-    "8-5255738908745969256-EchoInspector.zip"
-  ],
-  "scan_run": [
-    "49685308357",
-    "1"
-  ]
+  "pending_removals": [],
+  "confirmed_removals": []
 }
