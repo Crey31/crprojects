@@ -2,7 +2,7 @@
   "channel": "crprojects",
   "channel_id": 4438104099,
   "source_mode": "private-ready",
-  "last_message_id": 20,
+  "last_message_id": 21,
   "projects": [
     {
       "name": "XLXS_STUDIO.zip",
@@ -101,6 +101,17 @@
       "asset_id": 867637188,
       "asset_name": "20-5253972762359279752-EchoRAM.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/20-5253972762359279752-EchoRAM.zip",
+      "telegram_url": ""
+    },
+    {
+      "name": "EchoTether.zip",
+      "description": "ECHO / TETHER — iPhone Internet Bridge\n\nПосле обновления до новых версий iOS некоторые пользователи сталкиваются с ошибкой, из-за которой невозможно включить режим модема или раздать интернет с iPhone.\n\nEcho Tether — решение этой проблемы, позволяющее передавать мобильный интернет с iPhone на Windows в обход стандартного режима модема iOS.\n\nОсновные возможности:\n- Подключение через USB и Wireless.\n- Создание собственной Wi-Fi сети без роутера.\n- Работа с заблокированным экраном iPhone через iSH.\n- Автоматическая настройка и отключение системного прокси.\n- Установка необходимых компонентов для USB в один клик.\n- Мониторинг соединения и автоматическое восстановление после временных сбоев.\n- Встроенные пошаговые инструкции.\n- Поддержка русского, украинского и английского языков.\n  \nТребования: Windows 10/11, iPhone с приложением iSH и мобильным интернетом.\nОдин EXE. Без установки самого приложения. Без джейлбрейка. Без стандартного режима модема iOS.",
+      "message_id": 21,
+      "size": 160110,
+      "sha256": "0e4d21a7e6b786f29c8123df42fa6e2d2341b9eed095908e575b73cfb121aff3",
+      "asset_id": 891733709,
+      "asset_name": "21-5265227079913354645-EchoTether.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/21-5265227079913354645-EchoTether.zip",
       "telegram_url": ""
     }
   ],
