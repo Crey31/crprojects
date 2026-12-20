@@ -2,7 +2,7 @@
   "channel": "crprojects",
   "channel_id": 4438104099,
   "source_mode": "private-ready",
-  "last_message_id": 22,
+  "last_message_id": 24,
   "projects": [
     {
       "name": "XLXS_STUDIO.zip",
@@ -112,6 +112,17 @@
       "asset_id": 891733709,
       "asset_name": "21-5265227079913354645-EchoTether.zip",
       "url": "https://github.com/Crey31/crprojects/releases/download/projects/21-5265227079913354645-EchoTether.zip",
+      "telegram_url": ""
+    },
+    {
+      "name": "EchoUSB.zip",
+      "description": "Echo USB — Beyond the Connection.\n\nСовременное приложение на Rust для глубокой диагностики USB-портов, кабелей и мобильных устройств.\n\n• Мониторинг мощности, тока, напряжения и температуры.\n• Интерактивные графики в реальном времени.\n• Анализ USB-подключений и тестирование скорости.\n• Поддержка Android и iPhone.\n• База из 44 000+ записей моделей.\n• Apple Stability и Deep Recovery.\n• Android Smart Setup — персональные инструкции по подключению.\n• Экспорт диагностических отчётов.\nМинималистичный дизайн, высокая производительность, три языка интерфейса и работа без интернета.\n\nWindows 10/11 x64. Beta.\nМаксимум информации. Минимум лишних действий.",
+      "message_id": 24,
+      "size": 9083201,
+      "sha256": "5cbda2bda0d87f2345e53b9d6036552892a49e015dbe53211c3cf570fddabfba",
+      "asset_id": 912034197,
+      "asset_name": "24-5278477668201837967-EchoUSB.zip",
+      "url": "https://github.com/Crey31/crprojects/releases/download/projects/24-5278477668201837967-EchoUSB.zip",
       "telegram_url": ""
     }
   ],
